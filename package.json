@@ -12,7 +12,7 @@
     "check-module": "node src/cli.ts check"
   },
   "dependencies": {
-    "@oxvm/sdk": "0.0.40"
+    "@oxvm/sdk": "0.0.41"
   },
   "devDependencies": {
     "@types/node": "24.13.3",
