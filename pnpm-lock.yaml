@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@oxvm/sdk':
-        specifier: 0.0.47
-        version: 0.0.47
+        specifier: 0.0.48
+        version: 0.0.48
     devDependencies:
       '@types/node':
         specifier: 24.13.3
@@ -246,8 +246,8 @@ packages:
     resolution: {integrity: sha512-XlOlEbQcE9fmuXxrVTXCTlG2nlRXa9Rj3rr5Ue/+tX+nmkgbX720YHh0VR3hBF9xDvwnb8D2shVGOwNx+ulArw==}
     engines: {node: '>= 20.19.0'}
 
-  '@oxvm/sdk@0.0.47':
-    resolution: {integrity: sha512-KEmGrcMSN2/s1+RDhsOxJuABHIiCRnRjcCp0dlDtkhWfEgr3yUIreDOsZoEuJz+WrmHWBgBpvGP92hTmL37KTg==}
+  '@oxvm/sdk@0.0.48':
+    resolution: {integrity: sha512-AK5hOaWgNuzIn/UBzmpSsGix2Vgq5Xad0/PMAW2Und64FCI06/DfEL40jdEpBK7qHwi4jZX8/aFT6OV7kQhcOA==}
 
   '@pkgjs/parseargs@0.11.0':
     resolution: {integrity: sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg==}
@@ -686,7 +686,7 @@ snapshots:
 
   '@noble/hashes@2.0.1': {}
 
-  '@oxvm/sdk@0.0.47':
+  '@oxvm/sdk@0.0.48':
     dependencies:
       '@babel/generator': 7.29.7
       '@babel/parser': 7.29.7
